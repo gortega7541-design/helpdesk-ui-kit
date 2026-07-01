@@ -16,6 +16,7 @@ VARIABLES
     --radius:10px;
 }
 
+
 /*=========================
 GENERAL
 =========================*/
@@ -157,3 +158,9 @@ RESPONSIVE
     }
 
 }
+.logo{
+    display:block;
+    width:120px;
+    margin:20px auto;
+}
+
